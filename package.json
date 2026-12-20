@@ -15,7 +15,9 @@
     "docx",
     "annotation",
     "contracts",
-    "opencontracts"
+    "opencontracts",
+    "legal-ai",
+    "legaltech"
   ],
   "publishConfig": {
     "access": "public"
